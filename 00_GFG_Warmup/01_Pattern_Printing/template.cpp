@@ -14,15 +14,13 @@ class Solution {
         }
         
     }
-};
 // Inverted Right Angle Triangle Pattern
-class Solution {
-  public:
     void rightPattern(int n) {
         // code here
         // code here
               for(int i = n; i>0;i--){
                   for(int j = 0; j<i;j++){
+                   
                       cout<<"*";
                   }
                   cout<<endl;
@@ -30,8 +28,11 @@ class Solution {
 
           }
 };
-
-
+int main(){
+    Solution s;
+    s.printPattern(5);
+    s.rightPattern(5);
+}
 
 
 
