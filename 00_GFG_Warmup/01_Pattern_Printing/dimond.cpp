@@ -1,23 +1,23 @@
 #include <iostream>
 using namespace std;
-//  void halfdimond(){
-//     int n = 3;
-//     for (int i =1; i<=n ; i++){
-//         for (int j = 0 ; j < i; j++){
-//             cout<<"*";
-//         }
-//         cout<<endl;
+ void halfdimond(){
+    int n = 3;
+    for (int i =1; i<=n ; i++){
+        for (int j = 0 ; j < i; j++){
+            cout<<"*";
+        }
+        cout<<endl;
 
-//     }
-//     for(int i = n -1; i>0;i--){
-//                   for(int j = 0; j<i;j++){
+    }
+    for(int i = n -1; i>0;i--){
+                  for(int j = 0; j<i;j++){
                    
-//                       cout<<"*";
-//                   }
-//                   cout<<endl;
-//               }
+                      cout<<"*";
+                  }
+                  cout<<endl;
+              }
 
-//           }
+          }
     void fulldimond( int n){
         
         for(int i = 1; i <= n; i++){
@@ -47,7 +47,7 @@ using namespace std;
 
 int main()
 {
-    // halfdimond();
+    halfdimond();
     fulldimond(5);
 
    
