@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile and Run C++",
+            "type": "shell",
+            "command": "if (!(Test-Path '${workspaceFolder}\\bin')) { New-Item -ItemType Directory -Force -Path '${workspaceFolder}\\bin' | Out-Null }; g++ -std=c++17 '${file}' -o '${workspaceFolder}\\bin\\${fileBasenameNoExtension}.exe'; if ($LASTEXITCODE -eq 0) { & '${workspaceFolder}\\bin\\${fileBasenameNoExtension}.exe' }",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
